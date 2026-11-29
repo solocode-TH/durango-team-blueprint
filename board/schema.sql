@@ -27,7 +27,7 @@ CREATE TABLE "บันทึกตัดสินใจ" (
   "ผล" TEXT NOT NULL CHECK ("ผล" IN ('อนุมัติ','ไม่อนุมัติ','ส่งผู้ใช้','ตามแนะนำ (ผู้ใช้ไม่ตอบ)','ผู้ใช้ตัดสิน')),
   "เหตุผล" TEXT NOT NULL,
   "ถอยกลับ" TEXT NOT NULL,
-  "ผู้ตัดสิน" TEXT NOT NULL CHECK ("ผู้ตัดสิน" IN ('เลขา','ผู้ใช้'))
+  "ผู้ตัดสิน" TEXT NOT NULL CHECK ("ผู้ตัดสิน" IN ('เลขา','ผู้ใช้','เช็กลิสต์'))
 );
 -- ตาราง Community Support (ติดตามรายงานผู้เล่น · เก็บในฐานข้อมูลเครื่องเท่านั้น ไม่ขึ้น repo)
 CREATE TABLE discord_report_followup (

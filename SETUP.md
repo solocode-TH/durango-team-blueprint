@@ -24,7 +24,7 @@
 2. ไม่มี → `openbot.create_agent {name, title, description, initialMessage}`
    - title/description = «แม่แบบโปรไฟล์» ในไฟล์บทบาท (เติม `<…>` จาก team-config)
    - initialMessage: «อ่าน AGENTS.md ใน workspace ของคุณ แล้วตอบรับว่าเข้าใจบทบาท <ชื่อ> · ยังไม่ต้องเริ่มงาน»
-3. เขียน «แม่แบบ AGENTS.md» ลงไฟล์ `AGENTS.md` ใน workspace ของเอเจนนั้น (path จาก `openbot.read_agent`) เติมส่วน «เฉพาะทีมของคุณ»
+3. เขียน «แม่แบบ AGENTS.md» ลงไฟล์ `AGENTS.md` ใน workspace ของเอเจนนั้น (path จาก `openbot.read_agent`) · หัวข้อ «ร่วมทุกบทบาท» วางข้อความจาก [rules/common.md](rules/common.md) เต็ม ๆ · เติมส่วน «เฉพาะทีมของคุณ»
 4. `openbot.assign_agent_section {agentId, sectionId}`
 5. สกิลที่ทีมต้นแบบใช้ (ถ้ามีในคลัง `openbot.list_local_skills`): ประกาศรอบอัปเดต (เลขา/Community Support) · ดูคลิปผู้เล่นก่อนตอบ (Community Support) · diagram (เลขา) · openbot-data (ทุกตัวที่เขียนกระดาน) → `openbot.install_local_skill`
 
@@ -41,10 +41,10 @@
 ตรวจว่าผ่าน: 6 ห้อง · lead ถูก · สมาชิกตรงตาราง
 
 ## ขั้น 4 — กระดาน «งานทีม»
-- `openbot.list_tables` → ไม่มี → รัน [board/schema.sql](board/schema.sql) ทีละคำสั่งด้วย `openbot.execute_data`
-- แถวทดสอบ: `INSERT INTO "งานทีม" ("รหัสงาน","เรื่อง","ห้องตอนนี้","สถานะ","อัปเดตล่าสุด","ระดับ") VALUES (?,?,?,?,?,?)` ด้วย params `["SETUP-TEST","ทดสอบตั้งทีม","เลขา","รอ","<เวลาเครื่อง>","P3"]`
+- `openbot.list_tables` → ไม่มี → รัน [board/schema.sql](board/schema.sql) ทีละคำสั่งด้วย `openbot.execute_data` · มีตาราง «งานทีม» รุ่นก่อนแล้ว (ไม่มีคอลัมน์ «เปิดเมื่อ») → รัน [board/migrate-2026-11-30.sql](board/migrate-2026-11-30.sql) ตามขั้นในไฟล์
+- แถวทดสอบ: `INSERT INTO "งานทีม" ("รหัสงาน","เรื่อง","ห้องตอนนี้","สถานะ","เปิดเมื่อ","อัปเดตล่าสุด","ระดับ") VALUES (?,?,?,?,?,?,?)` ด้วย params `["SETUP-TEST","ทดสอบตั้งทีม","เลขา","รอ","<เวลาเครื่อง>","<เวลาเครื่อง>","P3"]`
 
-ตรวจว่าผ่าน: `openbot.query_data` อ่านแถว SETUP-TEST ได้ · ค่าห้อง/สถานะที่ไม่อยู่ในรายการถูกปฏิเสธ
+ตรวจว่าผ่าน: `openbot.query_data` อ่านแถว SETUP-TEST ได้ · ห้อง `งานกราฟฟิค` ใส่ได้ · ค่าห้อง/สถานะที่ไม่อยู่ในรายการถูกปฏิเสธ · มีตาราง «บันทึกตัดสินใจ»
 
 ## ขั้น 5 — โฟลเดอร์ทีม + wiki + repo
 1. โฟลเดอร์ที่ทุกเอเจนเห็น (Shared ของ OpenBot) · สร้าง `wiki/` (index · team · deploy · servers · incidents · log)

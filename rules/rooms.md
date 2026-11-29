@@ -1,12 +1,14 @@
 # ห้องงาน (channel) และการติดต่องาน
 
 ## ห้อง 6 ห้อง
+ชื่อห้องในตาราง = **ชื่อ channel จริงใน OpenBot ทุกตัวอักษร** (กระดานใช้ชื่อนี้ใน CHECK ของคอลัมน์ «ห้องตอนนี้») · ทีมต้นแบบสะกด «งานกราฟฟิค» · ทีมใหม่ตั้งชื่ออื่นได้ แต่ต้องแก้ CHECK ใน `board/schema.sql` ให้ตรงชื่อ channel ก่อนสร้างตาราง
+
 | ห้อง | lead | สมาชิก | งานที่เข้า | routine ของห้อง |
 |---|---|---|---|---|
 | งานวางแผน | Project Planner | Release Manager · Workflow Architect | งานใหญ่ / หลายขั้น / ไม่ชัด · workflow ทีม | – |
 | งานโค้ด | Game Engineer | Web Engineer · Security Engineer | แก้บั๊ก · ฟีเจอร์ · ปิดช่องโหว่ (มีผลยืนยันแล้ว) | – |
 | งานตรวจ | Code Reviewer | QA Engineer · Fidelity Analyst · Security Engineer | ตรวจ PR · ยืนยันบั๊ก · เทียบต้นฉบับ · เจาะระบบ | – |
-| งานกราฟิก | Web Engineer | Community Support | การ์ด · หน้าเว็บ · ภาพประกาศ · mockup (≥2 แบบ) | – |
+| งานกราฟฟิค | Web Engineer | Community Support | การ์ด · หน้าเว็บ · ภาพประกาศ · mockup (≥2 แบบ) | – |
 | งานเซิฟ | Release Manager | QA Engineer · Game Engineer | merge · เทสรวม · build · สลับรุ่น (หลังอนุมัติ) | เตรียมรอบ · ขึ้นเซิฟ (routines/) |
 | งานผู้เล่น | Community Support | QA Engineer | รายงานบั๊ก · คำร้อง · ตอบผู้เล่น | – (ใช้ routine ส่วนตัวของ Community Support) |
 

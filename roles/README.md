@@ -7,12 +7,12 @@
 | บทบาท | ขั้นหลัก | ห้อง (★ = lead) |
 |---|---|---|
 | [เลขา (Chief of Staff)](secretary.md) | 02 · 06 · 07 | นอกห้อง · ส่งงานทุกห้อง |
-| [Community Support (ดูแลผู้เล่น)](community-support.md) | 01 · 07 | งานผู้เล่น★ · งานกราฟิก |
+| [Community Support (ดูแลผู้เล่น)](community-support.md) | 01 · 07 | งานผู้เล่น★ · งานกราฟฟิค |
 | [Project Planner (วางแผนงาน)](project-planner.md) | 03 | งานวางแผน★ |
 | [Workflow Architect (ออกแบบระบบงานทีม)](workflow-architect.md) | 03 (workflow) | งานวางแผน |
 | [Release Manager (ผู้จัดการรอบขึ้นเซิฟ)](release-manager.md) | 07 | งานเซิฟ★ · งานวางแผน |
 | [Game Engineer (วิศวกรเซิฟเกม)](game-engineer.md) | 04 · 07 | งานโค้ด★ · งานเซิฟ |
-| [Web Engineer (วิศวกรเว็บ/หลังบ้าน)](web-engineer.md) | 04 | งานโค้ด · งานกราฟิก★ |
+| [Web Engineer (วิศวกรเว็บ/หลังบ้าน)](web-engineer.md) | 04 | งานโค้ด · งานกราฟฟิค★ |
 | [Security Engineer (Red Team)](security-engineer.md) | 01 · 03 · 04 | งานโค้ด · งานตรวจ |
 | [Code Reviewer (หัวหน้าตรวจคุณภาพโค้ด)](code-reviewer.md) | 05 | งานตรวจ★ |
 | [QA Engineer (ยืนยันบั๊กบนเซิฟจริง)](qa-engineer.md) | 01 · 03 · 07 | งานตรวจ · งานเซิฟ · งานผู้เล่น |

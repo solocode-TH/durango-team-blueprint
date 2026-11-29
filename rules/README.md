@@ -2,6 +2,7 @@
 | ไฟล์ | เรื่อง |
 |---|---|
 | [rooms.md](rooms.md) | ห้อง 6 ห้อง · คำแนะนำห้อง · ส่งตรงได้ 4 เรื่อง · รับงาน · lane |
+| [idle-research.md](idle-research.md) | ว่าง = ค้นต้นฉบับ (คิวค้น · อ่านอย่างเดียว · ที่มาทุกข้อ) |
 | [handoff.md](handoff.md) | ใบส่งต่อ: รูปแบบ + ตัวอย่าง |
 | [priority.md](priority.md) | ระดับ P0–P3 |
 | [approvals.md](approvals.md) | กรอบเลขาอนุมัติแทนผู้ใช้ · อะไรต้องถามผู้ใช้ |
@@ -10,7 +11,6 @@
 | [release.md](release.md) | รอบขึ้นเซิฟ · รอบเลื่อนรายชั่วโมง · hotfix P0 · ประกาศ |
 | [lanes.md](lanes.md) | lane/worktree · คิวงานหนัก · เคลียร์ lane และไฟล์ชั่วคราว |
 | [data-safety.md](data-safety.md) | ค่าลับ · ข้อมูลผู้เล่น · leak-scan · เก็บทุกอย่างบน GitHub |
-| [idle-research.md](idle-research.md) | ว่าง = ค้นต้นฉบับ (คิวค้น · อ่านอย่างเดียว · ที่มาทุกข้อ) |
 | [thread-per-task.md](thread-per-task.md) | **[ทดลอง]** เทรดใหม่ต่องาน · ความจำเฉพาะบทเรียน (ถอยได้) |
 | [reporting.md](reporting.md) | สรุปผู้บริหาร · คำถามถึงผู้ใช้ 10 นาที → แนะนำ · เวลาในบันทึก |
 

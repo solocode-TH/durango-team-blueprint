@@ -5,6 +5,7 @@
 |---|---|---|
 | ผู้เขียน push เพิ่มหลังขอ merge (3 ครั้งในวันเดียว) | commit แก้ตกค้าง ต้องเปิด PR ใหม่ | ผลตรวจลงท้าย «พร้อม merge · head <SHA>» · merge ด้วย `--match-head-commit` · ห้าม push หลังส่งตรวจ ([rules/merge.md](rules/merge.md)) |
 | main ขยับหลังเลขาอนุมัติ PR จน PR ชน · ผู้เขียน merge main เข้า branch PR แล้ว push (ผิดกฎ «ห้าม push หลังส่งตรวจ») | head ไม่ตรงที่อนุมัติ ต้องเปิด PR ใหม่จาก head เดิม (30 พ.ย.) | PR ชนหลังอนุมัติ = หยุดแจ้งเลขาก่อน ไม่แก้บน branch PR · เช็ก `git merge-tree --write-tree main <head>` ก่อน merge · ถ้า head เดิม merge ได้แล้ว = เปิด PR ใหม่ชี้ head เดิม · ห้าม force push |
+| เอเจนเดียวกัน 2 เทรดแก้ branch PR เดียวกันพร้อมกัน (merge main เข้า PR คนละรอบ · 39b51da แล้ว e153bb2) | head เปลี่ยน 2 ครั้งหลังอนุมัติ · เลขาต้องตามว่าตัวไหนจริง (30 พ.ย.) | **ห้ามสองเทรดแก้ branch เดียวกัน** · เทรดที่ไม่ได้เปิดงานนั้นอ่านอย่างเดียว · ก่อน push เช็ก `git log origin/<branch>` ว่าไม่มี commit ใหม่ที่ตัวเองไม่ได้ทำ · branch PR ที่อนุมัติแล้วห้าม push ทุกเทรด ([rules/thread-per-task.md](rules/thread-per-task.md)) |
 | `git rebase …; git push` — rebase ชนแต่ `;` ทำให้ push ยังวิ่ง | PR ถูกสร้างจาก commit ก่อน rebase | ต่อคำสั่งที่ขึ้นต่อกันด้วย `&&` · เช็ก head บน GitHub ก่อนส่งตรวจ |
 | `mkdir x && cd x && …; chmod 600 *` — mkdir ล้ม chmod วิ่งในโฟลเดอร์บน | โฟลเดอร์ทีมเปิดไม่ได้ ~5 นาที | ห้าม glob หลัง `;` · ใช้ path เต็ม + `&&` |
 | เอเจนพิมพ์ admin token ในผลคำสั่ง | ต้องเปลี่ยน token | ค่าลับอ่านจากที่เก็บคีย์ ห้าม echo ([rules/data-safety.md](rules/data-safety.md)) |

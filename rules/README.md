@@ -9,7 +9,7 @@
 | [similar-bugs.md](similar-bugs.md) | เจอบั๊กแล้วหาบั๊กคล้าย/ผลกระทบ |
 | [merge.md](merge.md) | PR · head SHA · merge ล็อก head |
 | [idle-research.md](idle-research.md) | ว่าง = ค้นต้นฉบับ (คิวค้น · อ่านอย่างเดียว · ที่มาทุกข้อ) |
-| [release.md](release.md) | รอบขึ้นเซิฟ · รอบเลื่อนรายชั่วโมง · hotfix P0 · ประกาศ |
+| [release.md](release.md) | รอบขึ้นเซิฟ · เร็ว+คุณภาพ (PR เดียวต่อรอบ · เสร็จทันรอบไหนขึ้นรอบนั้น) · รอบเลื่อนรายชั่วโมง · hotfix P0 · ประกาศ |
 | [lanes.md](lanes.md) | lane/worktree · คิวงานหนัก · เคลียร์ lane และไฟล์ชั่วคราว |
 | [data-safety.md](data-safety.md) | ค่าลับ · ข้อมูลผู้เล่น · leak-scan · เก็บทุกอย่างบน GitHub |
 | [thread-per-task.md](thread-per-task.md) | **[ทดลอง]** เทรดใหม่ต่องาน · ความจำเฉพาะบทเรียน (ถอยได้) |
